@@ -1,0 +1,20 @@
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+
+# Dependencies
+/vendor/
+/node_modules/
+
+# Logs
+*.log
+
+# Environment & config
+.env
+connection/
+configuration/
+db/
+
+# Local server files (WAMP/XAMPP)
+*.ini

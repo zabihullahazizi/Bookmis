@@ -1,0 +1,43 @@
+:root {
+  --rim:   #000000ff;
+  --hand:  #2F3B48;
+  --second:#D6453A;
+  --hub:   #F9D84B;
+  --bg:    #ffffff;
+}
+
+/* .header {
+  height: 150px;
+} */
+
+.clock-wrapper {
+  height: 100%;
+  max-width: unset;
+}
+.clock {
+  height: 130px;
+  width: 130px;
+  padding: 0;
+  max-width: unset;
+  aspect-ratio: 1 / 1;
+}
+
+
+.hand {
+  transform-origin: 250px 250px;
+  transition: transform 0.5s cubic-bezier(0.4,0,0.2,1);
+}
+
+.second-hand {
+  transition: transform 0.1s linear;
+}
+
+.center-dot {
+  filter: drop-shadow(0 2px 2px rgba(0,0,0,0.1));
+}
+
+.label {
+  text-align: center;
+  margin-top: 12px;
+  color: #555;
+}
